@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="textgraphics.vcxproj" Id="b2b05494-a3c0-4bcc-b018-eec5b47ce736" />
+</Solution>
